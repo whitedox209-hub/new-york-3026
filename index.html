@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+  <title>New York 3026 — ролик для Артёма</title>
+<meta name="description" content="Презентация ролика «Нью-Йорк 3026»: идея, герой, раскадровка по секундам, 3D-блокинг, персонажи и что согласовать.">
+<meta name="theme-color" content="#17181a">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="New York 3026 — ролик для Артёма">
+<meta property="og:description" content="Артём чуть не попал под такси — и на секунду увидел Нью-Йорк, который сам ловит любую опасность.">
+<meta property="og:image" content="media/cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700;800;900&family=Geologica:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">К ролику</a>
+
+<!-- Пешеходный светофор Нью-Йорка: таймер ролика, идёт вместе с прокруткой -->
+<div class="ped" aria-hidden="true">
+  <div class="ped-icon"><span class="hand"></span><span class="walker"></span></div>
+  <div class="ped-time led" id="pedTime">00:00</div>
+</div>
+
+<!-- ============ 00:00 · ОБЛОЖКА ============ -->
+<header class="sec cover w2026 is36" data-t="0" id="cover">
+  <!-- «Моргнул»: 2026 глазами Артёма → веки (K04) → та же точка в 3026 (K05) -->
+  <div class="eye s36" id="eye" role="img" aria-label="Нью-Йорк 2026 глазами Артёма: такси несётся прямо на него. Он моргает — и стоит в Нью-Йорке 3026, жёлтое такси пролетает над его головой.">
+    <img class="ei s26" src="media/b2026.jpg" alt="" fetchpriority="high">
+    <img class="ei s36" src="media/cover.jpg" alt="" fetchpriority="high">
+    <div class="lid lt"></div><div class="lid lb"></div>
+  </div>
+  <div class="wrap cover-top">
+    <div class="blade"><span>Broadway</span><i></i><span>5 Av</span></div>
+    <div class="xsig" aria-hidden="true">
+      <span class="xi hand"></span><span class="xi walker"></span>
+      <b class="xw"><span class="dw">Don't walk</span><span class="ww">Walk</span></b>
+    </div>
+  </div>
+  <div class="wrap cover-text">
+    <h1 class="cover-title"><span>New York</span> <span class="y"><span class="yd" aria-hidden="true"><i>2</i><i>3</i></span><span class="sr">3</span>026</span></h1>
+    <div class="cover-side">
+      <p class="cover-lead">Артём чуть не попал под такси — и&nbsp;на&nbsp;секунду увидел Нью-Йорк, который сам ловит любую опасность.</p>
+      <div class="cover-meta">
+        <span class="signal led">00:40</span>
+        <p>Ролик для Reels<br>40 секунд · вертикаль 3:4</p>
+      </div>
+      <button class="again" type="button" id="again">Моргнуть ещё раз</button>
+    </div>
+  </div>
+  <div class="zebra" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+<!-- ============ РОЛИК ЦЕЛИКОМ: плеер появится, когда в media ляжет reel_v3.mp4 (js/ready.js) ============ -->
+<section class="sec reel w2026">
+  <div class="wrap reel-grid">
+    <figure class="reel-video" id="reel"></figure>
+    <div class="reel-text">
+      <h2 class="h-xl">Так будет идти ролик</h2>
+      <p class="lead" id="reelNote"></p>
+      <ol class="parts">
+        <li style="--n:16"><b>00:00</b>2026. Такси летит на&nbsp;него</li>
+        <li style="--n:26" class="p3026"><b>00:10</b>3026. Город ловит всех</li>
+        <li style="--n:22"><b>00:27</b>Ракета и&nbsp;возврат</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ИДЕЯ ============ -->
+<section class="sec idea w2026" data-t="2">
+  <div class="wrap">
+    <h2 class="h-xl">Один шаг на&nbsp;зебру — и&nbsp;тысяча лет вперёд</h2>
+    <div class="trip">
+      <figure><img src="media/w2026_taxi.jpg" width="834" height="1112" loading="lazy" alt="Такси несётся на Артёма, 2026"><figcaption><span class="led small">00:04</span><b>2026</b>Такси несётся на&nbsp;него</figcaption></figure>
+      <span class="arrow" aria-hidden="true"></span>
+      <figure><img src="media/cover.jpg" width="1086" height="1448" loading="lazy" alt="Артём в 3026, такси пролетает над ним"><figcaption><span class="led small halo-led">00:06</span><b>3026</b>Моргнул — город ловит опасность сам</figcaption></figure>
+      <span class="arrow" aria-hidden="true"></span>
+      <figure><img src="media/v5/k17.jpg" width="1086" height="1448" loading="lazy" alt="Рука Артёма на капоте такси, за стеклом водитель"><figcaption><span class="led small">00:34</span><b>2026</b>Открыл глаза: такси у&nbsp;ног</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ПОЧЕМУ СРАБОТАЕТ ============ -->
+<section class="sec why w2026" data-t="4">
+  <div class="wrap">
+    <h2 class="h-xl">Почему это наберёт просмотры</h2>
+    <div class="regs">
+      <div class="reg">
+        <div class="reg-sign"><span>Format</span><b>×6</b></div>
+        <p><b>Знакомый город × невозможное</b>50&nbsp;тыс. лайков против 8,4&nbsp;тыс.</p>
+      </div>
+      <div class="reg">
+        <div class="reg-sign"><span>First second</span><b>9/16</b></div>
+        <p><b>Чудо в первую секунду</b>У нас — вспышка 3026 на&nbsp;00:00</p>
+      </div>
+      <div class="reg">
+        <div class="reg-sign"><span>Night shots</span><b>0/16</b></div>
+        <p><b>Ни одного ночного хита</b>Наш 3026 — утро и&nbsp;солнце</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ГЕРОЙ ============ -->
+<section class="sec hero w2026" data-t="5">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="blade"><span>Hero</span></div>
+      <h2 class="h-l">Артём — единственный, кто смотрит вверх</h2>
+    </div>
+    <figure class="wide"><img src="media/artem_sheet.jpg" width="2000" height="1125" loading="lazy" alt="Лист героя: Артём с белыми волосами, лицо и фигура в разных ракурсах"></figure>
+  </div>
+</section>
+
+<!-- ============ ТОТ ЖЕ ПЕРЕКРЁСТОК ============ -->
+<section class="sec place w2026" data-t="6">
+  <div class="wrap">
+    <h2 class="h-l">Тот же перекрёсток через тысячу лет</h2>
+    <div class="pair">
+      <figure><img src="media/b2026.jpg" width="1536" height="1024" loading="lazy" alt="Бродвей и Пятая авеню сегодня: зебра, жёлтое такси"><figcaption><span class="led small">2026</span>Асфальт, зебра, такси на земле</figcaption></figure>
+      <figure class="f3026"><img src="media/b3026.jpg" width="1536" height="1024" loading="lazy" alt="Та же точка в 3026: каменная площадь, стеклянные башни, такси летит над головой"><figcaption><span class="led small halo-led">3026</span>Камень, стекло, такси над головой</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ РАСКАДРОВКА: три части ролика, данные — js/shots.js (BOARD) ============ -->
+<section class="sec board w2026" aria-labelledby="h-b1">
+  <div class="wrap"><h2 class="h-xl">Раскадровка</h2></div>
+  <div class="strip" data-part="1" data-title="2026. Такси летит на&nbsp;него" data-time="00:00–00:10"></div>
+</section>
+<section class="sec board w3026" aria-labelledby="h-b2">
+  <div class="strip" data-part="2" data-title="3026. Город ловит всех" data-time="00:10–00:27"></div>
+  <div class="strip" data-part="3" data-title="Ракета и&nbsp;возврат" data-time="00:27–00:40"></div>
+</section>
+
+<!-- ============ КАДР → БЛОКИНГ → КЛИП: закреплённая глава, данные — js/shots.js (CHAIN) ============ -->
+<section class="sec chain-intro w2026">
+  <div class="wrap">
+    <h2 class="h-xl">Кадр, блокинг, клип</h2>
+    <p class="lead">Сначала рисуем кадр. Потом ту&nbsp;же камеру снимаем в&nbsp;3D. По&nbsp;ней делаем готовый клип: три сцены уже&nbsp;сняты.</p>
+  </div>
+</section>
+<div class="chain" id="chain"></div>
+
+<section class="sec objects w3026" data-t="36">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="halo-sign">Cast of 3026</div>
+      <h2 class="h-l">Кто и что живёт в&nbsp;3026</h2>
+    </div>
+    <p class="lead narrow">У каждого объекта есть лист с&nbsp;четырёх сторон. По&nbsp;нему нейросеть рисует его одинаковым во&nbsp;всех кадрах.</p>
+    <div class="objs">
+      <figure><img src="media/obj_taxi3026.jpg" width="1360" height="768" loading="lazy" alt="Такси 3026, четыре вида"><figcaption><b>Taxi 3026</b>Жёлтое такси без колёс. Пролетает над Артёмом в&nbsp;первом кадре</figcaption></figure>
+      <figure><img src="media/obj_drone.jpg" width="1360" height="768" loading="lazy" alt="Грузовой дрон, четыре вида"><figcaption><b>Cargo drone</b>Грузовой дрон. Носит балки на&nbsp;стройке</figcaption></figure>
+      <figure><img src="media/obj_robot.jpg" width="1360" height="768" loading="lazy" alt="Робот-уборщик, четыре вида"><figcaption><b>Cleaner</b>Робот-уборщик. Бытовая мелочь будущего на&nbsp;каждой площади</figcaption></figure>
+      <figure><img src="media/obj_clerk.jpg" width="1360" height="768" loading="lazy" alt="Клерк 3026, четыре вида"><figcaption><b>Clerk 3026</b>Клерк будущего. Идёт, не&nbsp;поднимая глаз от&nbsp;телефона</figcaption></figure>
+      <figure class="w2"><img src="media/obj_crowd3026.jpg" width="1600" height="904" loading="lazy" alt="Толпа 3026: двадцать разных людей в светлой одежде"><figcaption><b>Crowd 3026</b>Толпа: все разные, светлая одежда, прозрачные телефоны</figcaption></figure>
+      <figure class="w2"><img src="media/obj_cars3026.jpg" width="1600" height="904" loading="lazy" alt="Машины 3026: летающий транспорт одной семьи форм"><figcaption><b>Traffic 3026</b>Транспорт неба: одна семья форм с&nbsp;такси, летят ровными коридорами</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ВОЗВРАТ В 2026: ЧТО СОГЛАСОВАТЬ ============ -->
+<section class="sec agree w2026" data-t="37.8">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="blade"><span>One way</span><i class="arr"></i></div>
+      <h2 class="h-xl">Что согласовать</h2>
+    </div>
+    <ol class="warn">
+      <li><span class="wn">1</span><p><b>Начало.</b> Ролик открывается вспышкой 3026 на&nbsp;долю секунды, потом реальный Нью-Йорк. Подходит?</p></li>
+      <li><span class="wn">2</span><p><b>Голос.</b> За&nbsp;кадром никто не&nbsp;говорит, только музыка и&nbsp;звуки. Или нужна версия с&nbsp;твоим голосом?</p></li>
+      <li><span class="wn">3</span><p><b>Длина.</b> Основная версия 40&nbsp;секунд, для тестов 20 и&nbsp;13. Какие нужны?</p></li>
+      <li><span class="wn">4</span><p><b>Формат.</b> 3:4 с&nbsp;запасом под&nbsp;9:16. Подходит для твоего Instagram?</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ КАК МЫ РАБОТАЕМ: ЛИНИЯ N ============ -->
+<section class="sec line w2026" data-t="39">
+  <div class="wrap">
+    <h2 class="h-l">Как мы работаем: от&nbsp;идеи до&nbsp;ролика</h2>
+    <ol class="stations">
+      <li class="done"><span class="st">N</span><b>Идея и сценарий</b>по&nbsp;секундам</li>
+      <li class="done"><span class="st">N</span><b>Раскадровка</b>15 новых кадров в&nbsp;фотореализме</li>
+      <li class="done"><span class="st">N</span><b>Листы героя и&nbsp;объектов</b>чтобы всё совпадало</li>
+      <li class="done"><span class="st">N</span><b>3D-блокинг</b>камера каждого кадра</li>
+      <li class="now"><span class="st">N</span><b>Генерация</b>кадр за&nbsp;кадром, лучшие дубли</li>
+      <li><span class="st">N</span><b>Монтаж и&nbsp;звук</b>под трек, цвет плёнки</li>
+    </ol>
+    <p class="lead narrow">Над роликом работают режиссёр и&nbsp;команда: сценарист, оператор-постановщик, фотограф, промпт-режиссёр, монтажёр-звукорежиссёр, арт-директор.</p>
+  </div>
+</section>
+
+<!-- ============ 00:40 · КОНТАКТЫ ============ -->
+<footer class="sec end w2026" data-t="40">
+  <div class="wrap end-grid">
+    <figure><img src="media/v5/k17d.jpg" width="1086" height="1448" loading="lazy" alt="Артём опёрся на капот такси, глазами водителя"></figure>
+    <div>
+      <div class="walk"><span class="walker big"></span><b>Walk</b></div>
+      <h2 class="h-l">Открыл глаза. Снова 2026.</h2>
+      <p class="lead">Студия · режиссёр Ян<br>Telegram — скоро здесь</p>
+    </div>
+  </div>
+  <div class="zebra" aria-hidden="true"></div>
+  <p class="foot">Черновик для Артёма · декабрь 2026 · не для публикации</p>
+</footer>
+</main>
+
+<dialog id="lb" aria-label="Кадр крупно"><button class="lb-x" type="button">Закрыть</button><img id="lbimg" alt=""><p id="lbcap"></p></dialog>
+<script src="js/ready.js"></script>
+<script src="js/shots.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
