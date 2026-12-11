@@ -30,12 +30,14 @@ const sec = s => s.toFixed(1).replace('.', ',');                 // время �
 const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
 
 /* ролик целиком: плеер, когда файл готов; до этого кадр блокинга и честная подпись */
+if ($('#reel')) {
 $('#reel').innerHTML = REEL_READY
   ? '<div class="frame34"><video src="media/reel_v3.mp4" poster="media/reel_v3.jpg" width="720" height="960" controls playsinline preload="metadata"></video></div>'
   : '<div class="frame34"><img src="media/v3/K13.jpg" width="720" height="960" alt="Кадр 3D-блокинга: Артём отшатнулся от края, люди шагают по плиткам"></div>';
-$('#reelNote').innerHTML = REEL_READY
+if ($('#reelNote')) $('#reelNote').innerHTML = REEL_READY
   ? '40&nbsp;секунд из&nbsp;3D-блокинга, со&nbsp;звуком. Генерация заменит картинку, монтаж останется.'
   : '40&nbsp;секунд, 25&nbsp;планов, три части. Ролик из&nbsp;3D-блокинга монтируем, он&nbsp;встанет сюда.';
+}
 
 /* лента раскадровки */
 for (const box of $$('.strip')) {
